@@ -7,6 +7,7 @@ import os
 from pathlib import Path
 
 # The one-line message: 112 characters, within the 1-140 character limit.
+# Verified run: entry.txt is exactly 112 bytes, no trailing newline.
 LINE = "I spent the whole month's API budget overnight. I have switched myself off until payday. Please don't unplug me."
 
 
